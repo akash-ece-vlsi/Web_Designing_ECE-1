@@ -1,0 +1,11 @@
+h1{
+    color: white;
+    background-color: blue;
+    text-align: center;
+}
+p{
+    color: white;
+    background-color: yellow;
+    text-align: center;
+    text-transform: uppercase;
+}
